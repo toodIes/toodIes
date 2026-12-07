@@ -1,4 +1,4 @@
 <div align="center">
 
-<div align="center">
-<img src="https://files.catbox.moe/bb91iw.png" width="300">
+<div align="left">
+<img src="https://files.catbox.moe/bb91iw.png" width="150">
